@@ -1,0 +1,2 @@
+Bungee (Copyright The Bungee Project Authors) and Manrope (Copyright The Manrope Project Authors)
+are licensed under the SIL Open Font License, Version 1.1: https://openfontlicense.org
